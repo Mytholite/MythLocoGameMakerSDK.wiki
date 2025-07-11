@@ -187,4 +187,4 @@ Now that you have the basics working:
 
 ---
 
-**Stuck?** Check the [Common Issues](Common-Issues) page or ask for help in our [GitHub discussions](https://github.com/Mytholite/MythLocoGameMakerSDK/discussions).
+**Stuck?** Check the [Common Issues](Common-Issues) page or ask for help in our [Discord Server](https://discord.com/invite/EBMbmpqjdz).
