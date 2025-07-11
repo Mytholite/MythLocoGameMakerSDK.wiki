@@ -4,6 +4,9 @@
 
 MythLoco is a comprehensive localization system for GameMaker Studio that makes managing multiple languages in your games simple and efficient.
 
+> [!WARNING]
+> This Wiki is WIP and some pages will be missing.
+
 ## 🚀 Getting Started
 
 New to MythLoco? Start here:
